@@ -25,6 +25,3 @@ sorting of your downloads into folders of your choosing. No more messy mod lists
 **Mod Presets**
 Sick of turning mods on and off because of conflicts? Wardrobe has your back.
 Working on mod group presets so you can switch looks, vibes, and OCs in one click.
-
-
-AI Usage: AI is used.
