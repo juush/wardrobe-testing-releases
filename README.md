@@ -1,4 +1,4 @@
-Join the [Discord](htpps://discord.gg/invite/9GaGThEk7G)
+Join the [Discord](https://discord.gg/invite/9GaGThEk7G)
 
 # Wardrobe — pre-release build
 
