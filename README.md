@@ -1,6 +1,7 @@
 # Wardrobe — pre-release build
 
-A little project I'm working on for FFXIV.
+A little project I'm working on for FFXIV, built with help from
+[Lumo](https://lumo.proton.me) (Proton's AI assistant).
 
 > **Requires the accompanying WardrobeBridge plugin** to use the app.
 > https://github.com/juush/wardrobe-testing-releases/releases/tag/v0.1.2-alpha.1
@@ -24,3 +25,6 @@ sorting of your downloads into folders of your choosing. No more messy mod lists
 **Mod Presets**
 Sick of turning mods on and off because of conflicts? Wardrobe has your back.
 Working on mod group presets so you can switch looks, vibes, and OCs in one click.
+
+
+AI Usage: AI is used.
