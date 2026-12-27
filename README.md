@@ -1,3 +1,5 @@
+Join the [Discord](htpps://discord.gg/9GaGThEk7G)
+
 # Wardrobe — pre-release build
 
 A little project I'm working on for FFXIV, built with help from
@@ -25,3 +27,4 @@ sorting of your downloads into folders of your choosing. No more messy mod lists
 **Mod Presets**
 Sick of turning mods on and off because of conflicts? Wardrobe has your back.
 Working on mod group presets so you can switch looks, vibes, and OCs in one click.
+
