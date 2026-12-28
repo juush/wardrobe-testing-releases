@@ -29,9 +29,9 @@ Sick of turning mods on and off because of conflicts? Wardrobe has your back.
 Working on mod group presets so you can switch looks, vibes, and OCs in one click.
 
 
-| Image 1 | Image 2 | Image 3 |
-| :---: | :---: | :---: |
-| <img width="300" alt="image" src="https://github.com/user-attachments/assets/799a2321-6f5c-40c4-8bcb-ef966103c4f2" /> | <img width="300" alt="image" src="https://github.com/user-attachments/assets/85a11f8c-c1d5-4451-ad66-00eb97fd11f7" /> | <img width="300" alt="image" src="https://github.com/user-attachments/assets/8dae238b-cf33-401a-ae97-61fe0fb40e2e" /> |
-| **Image 4** | **Image 5** | |
-| <img width="300" alt="image" src="https://github.com/user-attachments/assets/dc8b43f5-025f-4b34-a14c-978c6dbcc648" /> | <img width="300" alt="image" src="https://github.com/user-attachments/assets/7a38fdeb-1b2a-452b-8ac6-317d3366f844" /> | |
+
+| Manage Mods | Individual Mod Settings | Download Mods in 1 Place | Profiles 👀 | Easily Back up Mods |
+| :---: | :---: | :---: | :---: | :---: |
+| <img width="500" alt="Manage Mods" src="https://github.com/user-attachments/assets/799a2321-6f5c-40c4-8bcb-ef966103c4f2" /> | <img width="500" alt="Individual Mod Settings" src="https://github.com/user-attachments/assets/85a11f8c-c1d5-4451-ad66-00eb97fd11f7" /> | <img width="500" alt="Download Mods in 1 Place" src="https://github.com/user-attachments/assets/8dae238b-cf33-401a-ae97-61fe0fb40e2e" /> | <img width="500" alt="Profiles" src="https://github.com/user-attachments/assets/dc8b43f5-025f-4b34-a14c-978c6dbcc648" /> | <img width="500" alt="Easily Back up Mods" src="https://github.com/user-attachments/assets/7a38fdeb-1b2a-452b-8ac6-317d3366f844" /> |
+
 
