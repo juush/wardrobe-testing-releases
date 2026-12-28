@@ -1,4 +1,5 @@
 Join the [Discord](https://discord.gg/invite/9GaGThEk7G)
+Key required for access, you can request one in the discord!~ :D
 
 # Wardrobe — pre-release build
 
