@@ -22,10 +22,6 @@ ADHD? No problem! Everything you need is shiny, new, and all in one place:
 
 • **Stay up to date:** Never second-guess whether you missed an update again. :)
 
-
-
-In one place! Never again do you have to 
-
 ## Work in progress
 
 **XMA / Glamour Dresser / Heliosphere integration**
