@@ -15,8 +15,11 @@ A little project I'm working on for FFXIV, built with help from
 ADHD? No problem! Everything you need is shiny, new, and all in one place:
 
 • **All-in-one hub:** Handle downloads, preview images, and conflicting mods without leaving the app.
+
 • **Zero tab clutter:** Stop juggling four different browser tabs just to find and grab files.
+
 • **Hassle-free installs:** No more digging through your Downloads folder to find a mod.
+
 • **Stay up to date:** Never second-guess whether you missed an update again. :)
 
 
