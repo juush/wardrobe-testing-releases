@@ -10,12 +10,15 @@ A little project I'm working on for FFXIV, built with help from
 
 ## What works right now
 
-Download and Manage Mods
+**Download and Manage Mods**
+
 ADHD? No problem! Everything you need is shiny, new, and all in one place:
-• All-in-one hub: Handle downloads, preview images, and conflicting mods without leaving the app.
-• Zero tab clutter: Stop juggling four different browser tabs just to find and grab files.
-• Hassle-free installs: No more digging through your Downloads folder to find a mod.
-• Stay up to date: Never second-guess whether you missed an update again. :)
+
+• **All-in-one hub:** Handle downloads, preview images, and conflicting mods without leaving the app.
+• **Zero tab clutter:** Stop juggling four different browser tabs just to find and grab files.
+• **Hassle-free installs:** No more digging through your Downloads folder to find a mod.
+• **Stay up to date:** Never second-guess whether you missed an update again. :)
+
 
 
 In one place! Never again do you have to 
