@@ -11,6 +11,7 @@ Join the [Discord](https://discord.gg/invite/9GaGThEk7G)!
 > **Key required for access to Wardrobe.** You can request one in the Discord!~ :D
 >
 > **Requires the accompanying WardrobeBridge plugin** to use the app.
+> 
 > https://raw.githubusercontent.com/juush/wardrobe-bridge/main/repo.json
 
 ## What works right now
