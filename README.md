@@ -12,7 +12,7 @@ Join the [Discord](https://discord.gg/invite/9GaGThEk7G)!
 > https://raw.githubusercontent.com/juush/wardrobe-bridge/main/repo.json
 
 This is the Mod, Marketplace, and Social Network you've been waiting for!
-I've been waiting forever for someone to solve a lot of the headaches I have no one did. 
+I've been waiting forever for someone to solve a lot of the headaches I had with customization.
 
 Enter the Wardrobe Suite.
 
