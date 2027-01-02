@@ -27,6 +27,7 @@ Enter the Wardrobe Suite.
 **Overture**: Everything music! Want to list a personal stream? That's coming too~ I have some really cool things in the works for Twitch DJs!
 
 **Whisper**: The messaging app, including pop out messaging! All mod sharing is handled through Whisper.
+
 **Cabaret**: Venue directory (coming soon)
 
 **Kupo**: Looking forward to a new release? Follow your favorite Creators and Storefronts to stay up to date!
