@@ -24,7 +24,7 @@ Enter the Wardrobe Suite.
 
 **Lucarne**: The player to player sync system we use, it means only players you are synced with can send you mods! No risks of accidentally downloading a mod from the wrong person.
 
-**Overture**: Everything music! Want to list a personal stream? That's coming too~ I have some really cool things in the works for Twitch DJs!
+**Overture**: Everything music! Want to list a personal stream? Twitch stream? Radio? Pick a vibe, any vibe. Overture is here for you.
 
 **Whisper**: The messaging app, including pop out messaging! All mod sharing is handled through Whisper.
 
