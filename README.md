@@ -33,6 +33,6 @@ Enter the Wardrobe Suite.
 
 **AetherLens**: Want to share your latest glam, gpose, or maybe you just found a beautiful spot at just the right time and want to share it with the world. You can do that here!
 
-Ultimately, my goal is simplicity. Both in UI design and everyday use. There's no need to use something where 70% of its features are for 15% of its users.
+My goal is simplicity, both in UI design and everyday use. There's no need to use something where 70% of its features are for 15% of its users.
 
 The mission is to bring creators and collectors together into a single ecosystem where everything works seamlessly together. Collectors, DJs, visual artists, mod creators, even writers! The entire suite of Wardrobe is built for you, bringing an easy to use marketplace and system that is closely integrated with the tools you use every day.
