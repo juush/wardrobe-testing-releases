@@ -20,7 +20,7 @@ Enter the Wardrobe Suite.
 
 **Atelier**: Tablet first design. Atelier is how you manage everything in game!
 
-**Galleria**: Where you can find all your shopping needs, you can also find Atlas in the Galleria! The in app browser that allows you to visit your favorite marketplaces so Wardrobe can download, manage, and install everything for you! The app handles downloads, organization, and even installation!
+**Galleria**: Where you can find all your shopping needs, you can also find Atlas in the Galleria! The in app browser that allows you to visit your favorite marketplaces so Wardrobe can download, manage, and install everything for you!
 
 **Lucarne**: The player to player sync system we use, it means only players you are synced with can send you mods! No risks of accidentally downloading a mod from the wrong person.
 
